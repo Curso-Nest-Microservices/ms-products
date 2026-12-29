@@ -23,7 +23,7 @@ export class ProductsController {
   }
 
   //@Get(':id')
-  @MessagePattern({ cmd: 'get-product' })
+  @MessagePattern({ cmd: 'get-one-product' })
   findOne(@Payload('id', ParseIntPipe) id: number) {
     return this.productsService.findOne(id);
   }
